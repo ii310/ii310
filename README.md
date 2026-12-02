@@ -1,6 +1,4 @@
-# 🪐 About Me 💫
-🚀 I'm a Computer Science student passionate about physics, science, space and technology<br/> 
-🌏 I'm currently exploring different areas of interest and working on finding my next exciting project
+
 
 
 # 🛰️ Tech Stack 
